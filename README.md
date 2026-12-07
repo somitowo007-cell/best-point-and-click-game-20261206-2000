@@ -1,8 +1,8 @@
 # Emberwick Light — a point and click tale
 
-[![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun rank](https://make.fun/badge/rank/best-point-and-click-game-20261206-2000)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun reward](https://make.fun/badge/reward/best-point-and-click-game-20261206-2000)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/somitowo007-cell/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/somitowo007-cell/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 An original point and click game for the [Make the best point and click game](https://make.fun/bounty/best-point-and-click-game-20261206-2000) bounty. Night is falling over Emberwick, the great lantern is dark, and the fishing boats are coming home blind. Help Maren, the lighthouse keeper, find the brass key, open the sea chest, fill the lantern with oil, and light the night.
 
